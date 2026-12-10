@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRAFIT – сайт в каждом городе под его спрос</title>
+<meta name="description" content="Коммерческое предложение Deford для GRAFIT и партнёров: новый дизайн главного сайта, переезд на код и развитие поддоменов городов в течение года. 10 000 ₽ в месяц за город.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+<script>(function(){var t;try{t=localStorage.getItem('tema')}catch(e){}
+if(!t){var h=new Date().getHours();t=(h>=19||h<7||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches))?'dark':'light'}
+document.documentElement.setAttribute('data-theme',t)})();</script>
+<style>
+:root{
+  --bg:#eceef2;--card:#fff;--ink:#1e1e1e;--mute:rgba(40,40,40,.62);--line:rgba(40,40,40,.12);
+  --or:#fc8535;--or-soft:#fff2e9;--dark:#2a2c30;--ok:#2f7d4f;
+  --r:16px;--w:1340px;
+}
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#121315;--card:#1d1f23;--ink:#f1f1ef;--mute:rgba(235,235,232,.62);--line:rgba(255,255,255,.1);
+  --or-soft:#3a2a1e;--dark:#25272c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 'Inter',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 20px}
+@media(min-width:900px){.wrap{padding:0 50px}}
+h1,h2,h3{font-weight:400;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(32px,4.2vw,49px);max-width:900px;text-wrap:balance}
+h3{font-size:clamp(21px,2vw,26px);letter-spacing:-.02em;line-height:1.2}
+.tag{display:inline-block;padding:6px 16px;border:1px solid var(--line);border-radius:30px;font-size:14px;color:var(--mute);margin-bottom:18px}
+.lead{color:var(--mute);font-size:clamp(16px,1.5vw,18px);max-width:780px;margin-top:16px}
+.section{padding-top:clamp(70px,9vw,110px)}
+.head{margin-bottom:32px}
+.card{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.6vw,34px)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--or);color:#fff;border:0;border-radius:8px;padding:19px 28px;font:500 15px/1 'Inter',sans-serif;text-decoration:none;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(252,133,53,.35)}
+.btn.ghost{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3)}
+.btn.white{background:#fff;color:#282828}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.num{color:var(--or);font-size:clamp(34px,4vw,52px);letter-spacing:-.04em;line-height:1;font-weight:400}
+.mute{color:var(--mute)}
+small,.note{font-size:13px;color:var(--mute)}
+.note{margin-top:16px;max-width:900px}
+
+/* шапка */
+.top{position:fixed;left:0;right:0;top:14px;z-index:50}
+.top .bar{max-width:var(--w);margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;
+  background:rgba(30,30,30,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.12);border-radius:10px;width:calc(100% - 28px)}
+.top .logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-size:13px;white-space:nowrap}
+.top .logo img{height:18px;width:auto}
+.top .logo span{opacity:.55}
+.nav{display:none;gap:22px}
+.nav a{color:rgba(255,255,255,.75);text-decoration:none;font-size:14px;transition:color .3s}
+.nav a:hover{color:var(--or)}
+@media(min-width:1080px){.nav{display:flex}}
+.tema{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;font-size:17px;flex-shrink:0}
+
+/* первый экран */
+.hero{position:relative;overflow:hidden;color:#fff;background:#0d0d0d}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 22% 45%,rgba(0,0,0,.88) 0%,rgba(0,0,0,.35) 62%,rgba(0,0,0,.2) 100%),linear-gradient(0deg,rgba(0,0,0,.7),transparent 45%)}
+.hero .wrap{position:relative;padding-top:150px;padding-bottom:28px}
+.hero .kick{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:18px}
+.hero h1{font-size:clamp(38px,5.6vw,72px);max-width:880px;text-wrap:balance}
+.hero h1 b{font-weight:400;color:var(--or)}
+.hero p.sub{font-size:clamp(16px,1.5vw,19px);color:rgba(255,255,255,.78);max-width:640px;margin:22px 0 30px}
+.golos{margin-top:34px;max-width:560px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px;backdrop-filter:blur(6px)}
+.golos div{font-size:13px;color:rgba(255,255,255,.7);margin-bottom:8px}
+.golos audio{width:100%;height:40px}
+.feat{display:grid;grid-template-columns:1fr;gap:12px;margin-top:56px}
+@media(min-width:800px){.feat{grid-template-columns:repeat(3,1fr)}}
+.feat div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:22px 24px;backdrop-filter:blur(4px)}
+.feat i{display:block;width:6px;height:6px;border-radius:50%;background:var(--or);margin-bottom:34px}
+.feat b{display:block;font-weight:400;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.03em}
+.feat span{font-size:14px;color:rgba(255,255,255,.6)}
+
+/* главное */
+.ab{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.ab{grid-template-columns:1fr 1fr}}
+.ab .card h3{margin:6px 0 12px}
+.ab .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or)}
+.ab ul{list-style:none;display:grid;gap:9px;margin-top:6px}
+.ab li{padding-left:22px;position:relative;color:var(--mute)}
+.ab li:before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--or)}
+.ab .dark{background:var(--dark);color:#fff}
+.ab .dark li{color:rgba(255,255,255,.72)}
+.ab .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:6px 0 10px}
+
+/* спрос */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:900px){.stats{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1200px){.stats{grid-template-columns:repeat(6,1fr)}}
+.stat{background:var(--card);border-radius:var(--r);padding:24px}
+.stat .city{font-size:15px;margin-bottom:22px}
+.stat .num{font-size:clamp(30px,3vw,40px)}
+.stat small{display:block;margin-top:6px}
+.stat .lid{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+.stat .lid b{color:var(--ink);font-weight:500}
+.tw{overflow-x:auto;margin-top:12px;border-radius:var(--r);background:var(--card)}
+table{width:100%;border-collapse:collapse;font-size:15px;min-width:640px}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;font-size:13px;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.vyvod{margin-top:12px;background:var(--or-soft);border-radius:var(--r);padding:22px 26px;font-size:17px}
+
+/* как устроено */
+.split{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.split .photo{border-radius:var(--r);overflow:hidden;min-height:300px;background:#111}
+.split .photo img{width:100%;height:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{background:var(--bg);border-radius:6px;padding:9px 14px;font-size:14px}
+.domains{display:grid;gap:8px;margin-top:20px;font-size:15px}
+.domains div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.domains div:last-child{border-bottom:0}
+.domains code{font:500 14px/1.4 ui-monospace,Menlo,monospace;color:var(--or)}
+.shot{border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#111}
+.shot img{width:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+.duo{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.duo{grid-template-columns:1fr 1fr}}
+
+/* бренды */
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media(min-width:700px){.brands{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:1100px){.brands{grid-template-columns:repeat(9,1fr)}}
+.brands div{background:var(--card);border-radius:10px;padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.brands img{height:34px;width:auto;object-fit:contain;opacity:.85}
+html[data-theme=dark] .brands img{filter:invert(1) brightness(1.4);opacity:.75}
+.brands .more{justify-content:center;color:var(--or);font-size:14px;text-align:center}
+
+/* план */
+.q{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:800px){.q{grid-template-columns:1fr 1fr}}
+@media(min-width:1200px){.q{grid-template-columns:repeat(4,1fr)}}
+.q .card{display:flex;flex-direction:column}
+.q .qn{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--or);margin-bottom:26px}
+.q h3{margin-bottom:14px}
+.q ul{list-style:none;display:grid;gap:8px;font-size:15px;color:var(--mute)}
+.q li{padding-left:18px;position:relative}
+.q li:before{content:"";position:absolute;left:0;top:.66em;width:8px;height:2px;background:var(--or)}
+.q .itog{margin-top:auto;padding-top:18px;font-size:14px}
+.q .itog b{font-weight:500;color:var(--ink)}
+.skvoz{margin-top:12px;background:var(--dark);color:#fff;border-radius:var(--r);padding:clamp(22px,2.6vw,34px);display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:900px){.skvoz{grid-template-columns:1.1fr 1fr 1fr}}
+.skvoz p{color:rgba(255,255,255,.7);font-size:15px;margin-top:8px}
+.skvoz h3{color:#fff}
+.cikl{display:grid;gap:12px;grid-template-columns:1fr;margin-top:12px}
+@media(min-width:900px){.cikl{grid-template-columns:repeat(4,1fr)}}
+.cikl .card{position:relative}
+.cikl .st{width:34px;height:34px;border-radius:50%;background:var(--or-soft);color:var(--or);display:flex;align-items:center;justify-content:center;font-weight:500;margin-bottom:18px}
+.cikl p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* кабинет */
+.kab{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.kab{grid-template-columns:.85fr 1.15fr}}
+.kab .list{display:grid;gap:12px}
+.kab .list .card p{color:var(--mute);font-size:15px;margin-top:8px}
+
+/* кейсы */
+.keys{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.keys{grid-template-columns:1fr 1fr}}
+.keys .nums{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px;margin:20px 0 22px}
+.keys .nums small{display:block;margin-top:6px}
+
+/* входит */
+.vh{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:900px){.vh{grid-template-columns:1fr 1fr}}
+.vh ul{list-style:none;display:grid;gap:11px;margin-top:16px}
+.vh li{padding-left:30px;position:relative}
+.vh li:before{position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px}
+.vh .da li:before{content:"✓";background:var(--or-soft);color:var(--or)}
+.vh .net li:before{content:"+";background:var(--bg);color:var(--mute)}
+.vh .net li{color:var(--mute)}
+
+/* цена */
+.cena{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.cena{grid-template-columns:1fr 1fr}}
+.cena .big{background:var(--dark);color:#fff}
+.cena .big .num{font-size:clamp(46px,6vw,76px)}
+.cena .big p{color:rgba(255,255,255,.72);margin-top:14px}
+.cena .big .min{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.cena .big .min b{font-weight:400;font-size:28px;letter-spacing:-.03em}
+.cena table{min-width:0}
+.cena td:last-child,.cena th:last-child{text-align:right}
+.cena tr.sum td{font-weight:500;font-size:17px}
+
+/* призыв */
+.cta{margin-top:12px;background:var(--or);color:#fff;border-radius:var(--r);padding:clamp(26px,3vw,42px);display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:1000px){.cta{grid-template-columns:1.2fr 1fr;align-items:center}}
+.cta h2{color:#fff}
+.cta ol{list-style:none;counter-reset:s;display:grid;gap:10px}
+.cta li{counter-increment:s;padding-left:38px;position:relative;font-size:16px}
+.cta li:before{content:counter(s);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--or);font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.cta .btns{margin-top:22px}
+footer{margin:12px auto 30px}
+footer .card{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;font-size:13px;color:var(--mute)}
+footer img{height:16px;width:auto}
+html[data-theme=light] footer .lw,html:not([data-theme=dark]) footer .lw{display:none}
+html[data-theme=dark] footer .ld{display:none}
+
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+#lb img{max-height:92vh;max-width:96vw;border-radius:8px}
+#lb button{position:absolute;top:12px;right:18px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
+@media(max-width:600px){.hero .wrap{padding-top:120px}.top .logo span{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="bar">
+  <a class="logo" href="#"><img src="img/logo.svg" alt="GRAFIT"><span>× Deford · предложение</span></a>
+  <nav class="nav">
+    <a href="#glavnoe">Главное</a><a href="#spros">Спрос</a><a href="#plan">План на год</a><a href="#kabinet">Кабинет</a><a href="#keysy">Кейсы</a><a href="#cena">Стоимость</a>
+  </nav>
+  <button class="tema" id="tema" aria-label="Сменить тему">◐</button>
+</div></header>
+
+<section class="hero">
+  <div class="bg"><picture><source media="(max-width:700px)" srcset="img/hero-m.webp"><img src="img/hero.webp" alt="Мастер GRAFIT за работой"></picture></div>
+  <div class="wrap">
+    <div class="kick">Коммерческое предложение · декабрь 2026</div>
+    <h1>Сайт GRAFIT в каждом городе – <b>под спрос этого города</b></h1>
+    <p class="sub">Новый дизайн главного сайта, переезд на код и развитие поддоменов городов в течение года. Заявки города приходят в кабинет партнёра.</p>
+    <div class="btns">
+      <a class="btn" href="#plan">Смотреть план на год ›</a>
+      <a class="btn ghost" href="#cena">Стоимость</a>
+    </div>
+    <div class="golos"><div>Коротко голосом – 1 минута 40 секунд</div><audio controls preload="none" src="itog.mp3"></audio></div>
+    <div class="feat">
+      <div><i></i><b>10 000 ₽ в месяц</b><span>за город, старт – от 5 городов</span></div>
+      <div><i></i><b>Свои заявки</b><span>кабинет города и отчёт каждый месяц</span></div>
+      <div><i></i><b>Год развития</b><span>новые страницы и статьи каждый месяц</span></div>
+    </div>
+  </div>
+</section>
+
+<main>
+<section class="section" id="glavnoe"><div class="wrap">
+  <div class="head"><span class="tag">главное</span><h2>Где сайт сейчас, где будет через год и сколько это стоит</h2></div>
+  <div class="ab">
+    <div class="card">
+      <div class="k">Сейчас</div>
+      <h3>Главный сайт – около 40 страниц</h3>
+      <ul>
+        <li>ТО, ремонт и русификация пяти марок: Lixiang, Zeekr, Voyah, Avatr, Lynk & Co</li>
+        <li>Страницы написаны под Москву</li>
+        <li>У Уфы свой поддомен, у остальных городов – адрес в подвале сайта</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="k">Через год</div>
+      <h3>У каждого города – свой сайт на поддомене</h3>
+      <ul>
+        <li>До 30 китайских марок: страницы марок, моделей и услуг – по спросу именно этого города</li>
+        <li>10–30 статей в месяц – ответы на вопросы владельцев и нейросетям</li>
+        <li>Кабинет города: свои заявки, откуда пришли, что работает</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="k">Что делаем</div>
+      <h3>Развиваем сайт весь год, а не сдаём и уходим</h3>
+      <ul>
+        <li>Первый квартал – новый дизайн главного сайта, переезд на код и запуск городов</li>
+        <li>Дальше каждый месяц – новые страницы по спросу и доработка вышедших по аналитике</li>
+        <li>Раз в месяц – отчёт в кабинете: заявки, поиск, что дорабатываем</li>
+      </ul>
+    </div>
+    <div class="card dark">
+      <div class="k">Сколько стоит</div>
+      <div class="price"><span class="num">10 000 ₽</span><span>в месяц за город</span></div>
+      <ul>
+        <li>Старт – от 5 городов, то есть от 50 000 ₽ в месяц</li>
+        <li>Каждый город платит за свой поддомен: у него свой спрос, свои страницы и свои заявки</li>
+        <li>Новый город подключается в любой месяц</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="spros"><div class="wrap">
+  <div class="head"><span class="tag">спрос</span><h2>В каждом городе ищут свои марки – поэтому сайт города не копия Москвы</h2>
+  <p class="lead">Сколько раз в месяц люди ищут ремонт, сервис и обслуживание китайских машин в городах GRAFIT.</p></div>
+  <div class="stats">
+    <div class="stat"><div class="city">Москва</div><div class="num">22 000</div><small>запросов в месяц</small><div class="lid">Первые: <b>Geely, Haval, Chery</b></div></div>
+    <div class="stat"><div class="city">Екатеринбург</div><div class="num">2 000</div><small>запросов в месяц</small><div class="lid">Первые: <b>Haval, Chery, Geely</b></div></div>
+    <div class="stat"><div class="city">Краснодар</div><div class="num">1 950</div><small>запросов в месяц</small><div class="lid">Первые: <b>Chery, Haval, Geely</b></div></div>
+    <div class="stat"><div class="city">Уфа</div><div class="num">850</div><small>запросов в месяц</small><div class="lid">Первые: <b>Haval, Chery, Geely</b></div></div>
+    <div class="stat"><div class="city">Севастополь</div><div class="num">230</div><small>запросов в месяц</small><div class="lid">Первые: <b>Geely, Chery, Haval</b></div></div>
+    <div class="stat"><div class="city">Махачкала</div><div class="num">190</div><small>запросов в месяц</small><div class="lid">Первые: <b>Changan, Geely, Lixiang</b></div></div>
+  </div>
+  <div class="tw"><table>
+    <tr><th>Город</th><th>Запросов в месяц</th><th>Марок, которые ищут от 10 раз в месяц</th><th>Пять марок с наибольшим спросом</th></tr>
+    <tr><td>Москва</td><td class="n">21 949</td><td class="n">15 из 16</td><td>Geely 5 547 · Haval 4 494 · Chery 2 644 · Changan 1 949 · Lixiang 1 234</td></tr>
+    <tr><td>Екатеринбург</td><td class="n">1 988</td><td class="n">14 из 16</td><td>Haval 489 · Chery 445 · Geely 438 · Changan 149 · Omoda 79</td></tr>
+    <tr><td>Краснодар</td><td class="n">1 954</td><td class="n">14 из 16</td><td>Chery 512 · Haval 316 · Geely 311 · Changan 241 · Omoda 135</td></tr>
+    <tr><td>Уфа</td><td class="n">846</td><td class="n">10 из 16</td><td>Haval 303 · Chery 168 · Geely 150 · Changan 78 · Voyah 27</td></tr>
+    <tr><td>Севастополь</td><td class="n">233</td><td class="n">6 из 16</td><td>Geely 61 · Chery 57 · Haval 42 · Omoda 20 · Tank 14</td></tr>
+    <tr><td>Махачкала</td><td class="n">192</td><td class="n">6 из 16</td><td>Changan 56 · Geely 52 · Lixiang 22 · Haval 21 · Zeekr 17</td></tr>
+  </table></div>
+  <div class="vyvod">Москва чаще ищет Geely, Краснодар – Chery, Уфа и Екатеринбург – Haval, Махачкала – Changan. Поэтому сайт каждого города начинаем с марок, которые ищут в нём, а не повторяем Москву.</div>
+  <p class="note">Источник – Яндекс Вордстат через XMLRiver, последние 30 дней, снято 10.12.2026. Запросы «ремонт», «сервис», «обслуживание» + 16 китайских марок латиницей и по-русски. Частоты могут частично пересекаться, поэтому это оценка порядка спроса, а не точное число. Плюс общие запросы вроде «ремонт китайских автомобилей»: Москва 735, Екатеринбург 115, Краснодар 67, Махачкала 58, Уфа 51, Севастополь 10.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><span class="tag">как устроено</span><h2>Главный сайт на новом дизайне и поддомен у каждого города</h2></div>
+  <div class="split">
+    <div class="card">
+      <h3>Страница города – не копия</h3>
+      <p class="mute" style="margin-top:12px">Берём каркас главного сайта и собираем страницу заново под город: его спрос, его марки и модели, его слова в запросах. Поисковики видят отдельную страницу, а не дубль Москвы.</p>
+      <div class="chips"><span>тексты под город</span><span>SEO под спрос города</span><span>ответы для нейросетей</span><span>адрес, цены и часы</span><span>фото вашего сервиса</span><span>отзывы города</span></div>
+      <div class="domains">
+        <div><code>grafit-service.ru</code><span class="mute">главный сайт, Москва</span></div>
+        <div><code>ufa.grafit-service.ru</code><span class="mute">Уфа – уже работает</span></div>
+        <div><code>krasnodar.grafit-service.ru</code><span class="mute">и так каждый город</span></div>
+      </div>
+    </div>
+    <div class="photo"><img src="img/about-2.webp" alt="Команда GRAFIT с клиентом" loading="lazy"></div>
+  </div>
+  <div class="duo">
+    <div><div class="shot" data-lb><img src="img/dizayn-glavnaya.webp" alt="Новый дизайн главной GRAFIT" loading="lazy"></div><div class="cap">Новый дизайн главного сайта – по нему собираем и сайты городов</div></div>
+    <div><div class="shot" data-lb><img src="img/dizayn-uslugi.webp" alt="Новый дизайн: услуги и марки" loading="lazy"></div><div class="cap">Услуги и выбор марки – в каждом городе свой набор марок</div></div>
+  </div>
+</div></section>
+
+<section class="section" id="plan"><div class="wrap">
+  <div class="head"><span class="tag">план на год</span><h2>Каждый квартал сайт города растёт на новый слой страниц</h2>
+  <p class="lead">Сначала то, что ищут чаще всего, потом глубже: марка → модель → услуга. Порядок внутри квартала – по спросу города.</p></div>
+  <div class="brands">
+    <div><img src="img/b-lixiang.webp" alt="">Lixiang</div><div><img src="img/b-zeekr.webp" alt="">Zeekr</div><div><img src="img/b-voyah.webp" alt="">Voyah</div><div><img src="img/b-avatr.webp" alt="">Avatr</div><div><img src="img/b-geely.webp" alt="">Geely</div><div><img src="img/b-haval.webp" alt="">Haval</div><div><img src="img/b-chery.webp" alt="">Chery</div><div><img src="img/b-changan.webp" alt="">Changan</div><div><img src="img/b-omoda.webp" alt="">Omoda</div>
+    <div><img src="img/b-jaecoo.webp" alt="">Jaecoo</div><div><img src="img/b-exeed.webp" alt="">Exeed</div><div><img src="img/b-jetour.webp" alt="">Jetour</div><div><img src="img/b-denza.webp" alt="">Denza</div><div><img src="img/b-hongqi.webp" alt="">Hongqi</div><div><img src="img/b-byd.webp" alt="">BYD</div><div><img src="img/b-leopard.webp" alt="">Leopard</div><div><img src="img/b-polarstone.webp" alt="">Polarstone</div><div class="more">+ NIO и другие – до 30 марок</div>
+  </div>
+  <div class="q" style="margin-top:12px">
+    <div class="card">
+      <div class="qn">Квартал 1</div>
+      <h3>Новый сайт и страницы марок</h3>
+      <ul>
+        <li>Новый дизайн главного сайта и переезд с Тильды на код</li>
+        <li>Поддомены городов, адреса, телефоны, формы</li>
+        <li>Страница каждой марки: ремонт и обслуживание со списком услуг</li>
+        <li>Кабинет города: заявки и базовая аналитика</li>
+      </ul>
+      <div class="itog">Итог: <b>все марки города со своими услугами</b></div>
+    </div>
+    <div class="card">
+      <div class="qn">Квартал 2</div>
+      <h3>Марка + модель</h3>
+      <ul>
+        <li>Страницы моделей – сначала самые популярные в городе</li>
+        <li>В Москве одни модели, в Краснодаре другие – по спросу</li>
+        <li>В кабинет добавляем Метрику: каналы, конверсию, поиск</li>
+      </ul>
+      <div class="itog">Итог: <b>около 150 моделей по всем маркам</b></div>
+    </div>
+    <div class="card">
+      <div class="qn">Квартал 3</div>
+      <h3>Услуги</h3>
+      <ul>
+        <li>Около 60 услуг: ТО, диагностика, русификация, установка сим-карты, настройка, доп. оборудование и другие</li>
+        <li>Каждая услуга – по маркам, где её ищут</li>
+        <li>В кабинете – позиции в Яндексе и Google</li>
+      </ul>
+      <div class="itog">Итог: <b>услуга × марка там, где есть спрос</b></div>
+    </div>
+    <div class="card">
+      <div class="qn">Квартал 4</div>
+      <h3>Вглубь и до 30 марок</h3>
+      <ul>
+        <li>Марка + модель + услуга – от самой популярной марки вниз</li>
+        <li>Новые марки: NIO и другие, которые обслуживает GRAFIT</li>
+        <li>В кабинете – поведение: с телефона или компьютера, где уходят</li>
+      </ul>
+      <div class="itog">Итог: <b>сотни страниц под реальные запросы</b></div>
+    </div>
+  </div>
+  <div class="skvoz">
+    <div><h3>Весь год, каждый месяц</h3><p>Не делаем страниц «на всякий случай»: каждая появляется под запрос, который ищут в городе.</p></div>
+    <div><h3>Блог: 10–30 статей</h3><p>Статьи по спросу: ТО, зима, батарея, прошивка, русификация. Закрываем вопросы владельцев и ведём их на страницы услуг.</p></div>
+    <div><h3>Поиск и нейросети</h3><p>Страницы и статьи пишем так, чтобы их цитировали Алиса, ChatGPT и AI-обзор Google: короткие ответы, факты, цены «от», разметка.</p></div>
+  </div>
+  <div class="head" style="margin:56px 0 0"><h3>Как растёт каждая страница</h3></div>
+  <div class="cikl">
+    <div class="card"><div class="st">1</div><h3>Публикуем базу</h3><p>Страница выходит с ценами, услугами и формой заявки.</p></div>
+    <div class="card"><div class="st">2</div><h3>Смотрим аналитику</h3><p>Позиции в Яндексе и Google, заходы, заявки, что появилось у конкурентов.</p></div>
+    <div class="card"><div class="st">3</div><h3>Дорабатываем</h3><p>Страницы на 2–10 месте дописываем и усиливаем, чтобы дойти до первых мест.</p></div>
+    <div class="card"><div class="st">4</div><h3>Сверяемся раз в месяц</h3><p>Отчёт в кабинете: что пришло, что работает, что делаем дальше.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="kabinet"><div class="wrap">
+  <div class="head"><span class="tag">кабинет города</span><h2>У каждого партнёра – свой кабинет со своими заявками</h2>
+  <p class="lead">Заявки делятся по городам: партнёр видит только свои. Раз в месяц сверяемся по цифрам в кабинете.</p></div>
+  <div class="kab">
+    <div class="list">
+      <div class="card"><h3>Заявки</h3><p>Формы, звонки и мессенджеры города в одном списке – с какой страницы и из какого источника пришёл клиент.</p></div>
+      <div class="card"><h3>Метрика и каналы</h3><p>Визиты, целевые действия, конверсия сайта; какой канал даёт заявки, а какой только заходы.</p></div>
+      <div class="card"><h3>Поиск и позиции</h3><p>Клики и показы в Яндексе и Google, по каким запросам находят, где страница стоит в выдаче.</p></div>
+      <div class="card"><h3>Поведение</h3><p>Как ведут себя люди на сайте: с телефона или компьютера, что дочитали, где бросили форму.</p></div>
+    </div>
+    <div>
+      <div class="shot" data-lb><img src="img/admin-metrika.webp" alt="Кабинет: метрика и каналы" loading="lazy"></div>
+      <div class="cap">Метрика и каналы: 171 целевое действие за 30 дней – формы, звонки, мессенджеры</div>
+      <div class="shot" data-lb style="margin-top:12px"><img src="img/admin-poisk.webp" alt="Кабинет: поиск в Яндексе и Google" loading="lazy"></div>
+      <div class="cap">Поиск: Вебмастер и Search Console с запросами</div>
+      <div class="shot" data-lb style="margin-top:12px"><img src="img/admin-povedenie.webp" alt="Кабинет: поведение на сайте" loading="lazy"></div>
+      <div class="cap">Поведение: каждый визит разобран. Кабинет нашего клиента EV Service, Новосибирск, 10.11–09.12.2026</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="keysy"><div class="wrap">
+  <div class="head"><span class="tag">кейсы</span><h2>Так это уже работает у сервисов китайских машин</h2></div>
+  <div class="keys">
+    <div class="card">
+      <h3>EV Service, Новосибирск</h3>
+      <p class="mute" style="margin-top:8px">Сервис китайских электромобилей и гибридов. Запустили новый сайт на коде и каждый месяц добавляем страницы марок, моделей и услуг. Рекламы нет – только поиск.</p>
+      <div class="nums">
+        <div><div class="num">18 → 669</div><small>визитов из поиска в месяц: сентябрь → ноябрь 2026</small></div>
+        <div><div class="num">84</div><small>обращения из поиска за ноябрь: формы, звонки, мессенджеры</small></div>
+        <div><div class="num">1 153</div><small>клика из Google за месяц, 07.11–06.12</small></div>
+        <div><div class="num">18%</div><small>визитов заканчиваются целевым действием</small></div>
+      </div>
+      <p class="mute" style="font-size:15px">Уже в октябре сайт был в источниках AI-обзора Google по главному запросу «сервис китайских электромобилей Новосибирск».</p>
+      <div class="shot" data-lb style="margin-top:18px"><img src="img/sait-ev-sibir.webp" alt="Сайт EV Service" loading="lazy"></div>
+    </div>
+    <div class="card">
+      <h3>Evolution Car Service, Минск</h3>
+      <p class="mute" style="margin-top:8px">Тот же подход в другой стране: сайт перенесли с Тильды на код, собрали страницы 35 моделей и разделы марок, блог по спросу Минска.</p>
+      <div class="nums">
+        <div><div class="num">35</div><small>моделей со своими страницами ремонта и ТО</small></div>
+        <div><div class="num">11</div><small>разделов марок и услуг</small></div>
+      </div>
+      <p class="mute" style="font-size:15px">Страница модели отвечает на всё сразу: что входит в ТО, сколько стоит, где сервис – и ведёт на запись.</p>
+      <div class="shot" data-lb style="margin-top:18px"><img src="img/sait-evo-minsk.webp" alt="Сайт Evolution Car Service" loading="lazy"></div>
+    </div>
+  </div>
+  <p class="note">Цифры EV Service – Яндекс Метрика и Google Search Console клиента, сняты 10.12.2026.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><span class="tag">что входит</span><h2>Это развитие сайта – прочная база для поиска и нейросетей</h2>
+  <p class="lead">Мы строим и растим сайт каждого города. Для рывка в выдаче поверх этой базы подключаются ссылки и дополнительные статьи – отдельно, когда городу это нужно.</p></div>
+  <div class="vh">
+    <div class="card da"><h3>Входит в 10 000 ₽ за город</h3>
+      <ul>
+        <li>Поддомен города на новом дизайне</li>
+        <li>Страницы марок, моделей и услуг по плану года</li>
+        <li>10–30 статей в месяц по спросу</li>
+        <li>Тексты и разметка для ответов нейросетей</li>
+        <li>Доработка вышедших страниц по аналитике</li>
+        <li>Кабинет: заявки, метрика, поиск, позиции, поведение</li>
+        <li>Отчёт и сверка раз в месяц</li>
+      </ul>
+    </div>
+    <div class="card net"><h3>Подключается отдельно</h3>
+      <ul>
+        <li>Ссылки на сайт – линкбилдинг и размещения</li>
+        <li>Статьи сверх плана для быстрого роста</li>
+        <li>Карточки на Яндекс Картах и 2ГИС</li>
+        <li>Реклама в Яндекс Директе</li>
+        <li>Фото- и видеосъёмка сервиса</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="cena"><div class="wrap">
+  <div class="head"><span class="tag">стоимость</span><h2>10 000 ₽ в месяц за город, старт – от 5 городов</h2></div>
+  <div class="cena">
+    <div class="card big">
+      <div class="num">10 000 ₽</div>
+      <p>в месяц за каждый город. У каждого города своя аналитика, свои страницы и свои заявки, поэтому город оплачивает свой поддомен.</p>
+      <div class="min"><b>от 50 000 ₽ в месяц</b><span style="color:rgba(255,255,255,.65)">– минимальный старт, 5 городов</span></div>
+      <p style="font-size:15px">Новый дизайн главного сайта и переезд на код – в первом квартале, в рамках этой оплаты.</p>
+    </div>
+    <div>
+      <div class="tw" style="margin-top:0"><table>
+        <tr><th>Если подключить все города GRAFIT</th><th>В месяц</th></tr>
+        <tr><td>Москва – главный сайт</td><td class="n">10 000 ₽</td></tr>
+        <tr><td>Уфа</td><td class="n">10 000 ₽</td></tr>
+        <tr><td>Краснодар</td><td class="n">10 000 ₽</td></tr>
+        <tr><td>Екатеринбург</td><td class="n">10 000 ₽</td></tr>
+        <tr><td>Махачкала</td><td class="n">10 000 ₽</td></tr>
+        <tr><td>Севастополь</td><td class="n">10 000 ₽</td></tr>
+        <tr class="sum"><td>Итого, 6 городов</td><td class="n">60 000 ₽</td></tr>
+      </table></div>
+      <p class="note">Новый партнёр GRAFIT подключает свой город в любой месяц – и получает сайт, который уже вырос на главном.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div>
+      <h2>Обсудим запуск за 30 минут</h2>
+      <div class="btns"><a class="btn white" href="https://t.me/Artem1Galimov">Написать в Telegram ›</a></div>
+    </div>
+    <ol>
+      <li>Список городов и кто платит за каждый</li>
+      <li>Доступы: Тильда, Яндекс Метрика, Вебмастер</li>
+      <li>Фото сервисов в городах – если есть</li>
+      <li>Старт: новый дизайн главного сайта и первые города</li>
+    </ol>
+  </div>
+</div></section>
+</main>
+
+<footer class="wrap"><div class="card">
+  <span><img class="ld" src="img/logo-dark.svg" alt="GRAFIT"><img class="lw" src="img/logo.svg" alt="GRAFIT"></span>
+  <span>Предложение подготовила студия Deford · Артём Галимов · декабрь 2026</span>
+</div></footer>
+
+<div id="lb"><button aria-label="Закрыть">×</button><img alt=""></div>
+<script>
+(function(){
+  var b=document.getElementById('tema');
+  b.onclick=function(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',t);try{localStorage.setItem('tema',t)}catch(e){}};
+  var lb=document.getElementById('lb'),li=lb.querySelector('img');
+  document.querySelectorAll('[data-lb] img').forEach(function(i){i.onclick=function(){li.src=i.src;lb.style.display='flex'}});
+  lb.onclick=function(e){if(e.target!==li)lb.style.display='none'};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.style.display='none'});
+})();
+</script>
+</body>
+</html>
