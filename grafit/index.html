@@ -137,6 +137,33 @@ td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
 html[data-theme=dark] .brands img{filter:invert(1) brightness(1.4);opacity:.75}
 .brands .more{justify-content:center;color:var(--or);font-size:14px;text-align:center}
 
+/* нейросети */
+.ai{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:1000px){.ai{grid-template-columns:1fr 1fr}}
+.ai .top1{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:14px 0 4px}
+.ai .top1 .num{font-size:clamp(44px,5vw,64px)}
+.ai .badge{display:inline-block;background:var(--or-soft);color:var(--or);border-radius:30px;padding:6px 14px;font-size:13px;font-weight:500;margin-bottom:6px}
+.bars{display:grid;gap:10px;margin-top:22px}
+.bars .cap2{font-size:13px;color:var(--mute);margin-bottom:2px}
+.bars .row{display:grid;grid-template-columns:132px 1fr 52px;align-items:center;gap:12px;font-size:14px}
+.bars .row span:first-child{color:var(--mute)}
+.bars .row.we span:first-child{color:var(--ink);font-weight:500}
+.bars .row b{font-weight:500;text-align:right;font-variant-numeric:tabular-nums}
+.bars .track{border-left:1px solid var(--line);height:16px}
+.bars .bar{height:100%;border-radius:0 4px 4px 0;background:#8a909c;min-width:2px}
+html[data-theme=dark] .bars .bar{background:#6a707b}
+.bars .row.we .bar,html[data-theme=dark] .bars .row.we .bar{background:var(--or)}
+.bars .row:hover .bar{filter:brightness(1.08)}
+.ns{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.ns span{background:var(--bg);border-radius:6px;padding:8px 12px;font-size:14px}
+.ns b{font-weight:500}
+.aeo{display:grid;gap:12px;grid-template-columns:1fr;margin-bottom:12px}
+@media(min-width:900px){.aeo{grid-template-columns:1fr 1fr 1fr}}
+.aeo p{color:var(--mute);font-size:15px;margin-top:8px}
+.aeo .dark{background:var(--dark);color:#fff}
+.aeo .dark p{color:rgba(255,255,255,.72)}
+@media(max-width:600px){.bars .row{grid-template-columns:104px 1fr 48px;gap:8px;font-size:13px}}
+
 /* план */
 .q{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:800px){.q{grid-template-columns:1fr 1fr}}
@@ -218,7 +245,7 @@ html[data-theme=dark] footer .ld{display:none}
 <header class="top"><div class="bar">
   <a class="logo" href="#"><img src="img/logo.svg" alt="GRAFIT"><span>× Deford · предложение</span></a>
   <nav class="nav">
-    <a href="#glavnoe">Главное</a><a href="#spros">Спрос</a><a href="#plan">План на год</a><a href="#kabinet">Кабинет</a><a href="#keysy">Кейсы</a><a href="#cena">Стоимость</a>
+    <a href="#glavnoe">Главное</a><a href="#ii">Нейросети</a><a href="#spros">Спрос</a><a href="#plan">План на год</a><a href="#kabinet">Кабинет</a><a href="#keysy">Кейсы</a><a href="#cena">Стоимость</a>
   </nav>
   <button class="tema" id="tema" aria-label="Сменить тему">◐</button>
 </div></header>
@@ -228,16 +255,16 @@ html[data-theme=dark] footer .ld{display:none}
   <div class="wrap">
     <div class="kick">Коммерческое предложение · декабрь 2026</div>
     <h1>Сайт GRAFIT в каждом городе – <b>под спрос этого города</b></h1>
-    <p class="sub">Новый дизайн главного сайта, переезд на код и развитие поддоменов городов в течение года. Заявки города приходят в кабинет партнёра.</p>
+    <p class="sub">Новый дизайн главного сайта, переезд на код и развитие поддоменов городов в течение года. Сайт города находят в Яндексе, Google и в ответах нейросетей, а заявки приходят в кабинет партнёра.</p>
     <div class="btns">
       <a class="btn" href="#plan">Смотреть план на год ›</a>
       <a class="btn ghost" href="#cena">Стоимость</a>
     </div>
-    <div class="golos"><div>Коротко голосом – 1 минута 40 секунд</div><audio controls preload="none" src="itog.mp3"></audio></div>
+    <div class="golos"><div>Коротко голосом – 2 минуты</div><audio controls preload="none" src="itog.mp3"></audio></div>
     <div class="feat">
       <div><i></i><b>10 000 ₽ в месяц</b><span>за город, старт – от 5 городов</span></div>
       <div><i></i><b>Свои заявки</b><span>кабинет города и отчёт каждый месяц</span></div>
-      <div><i></i><b>Год развития</b><span>новые страницы и статьи каждый месяц</span></div>
+      <div><i></i><b>Поиск и нейросети</b><span>новые страницы и статьи каждый месяц, весь год</span></div>
     </div>
   </div>
 </section>
@@ -260,7 +287,7 @@ html[data-theme=dark] footer .ld{display:none}
       <h3>У каждого города – свой сайт на поддомене</h3>
       <ul>
         <li>До 30 китайских марок: страницы марок, моделей и услуг – по спросу именно этого города</li>
-        <li>10–30 статей в месяц – ответы на вопросы владельцев и нейросетям</li>
+        <li>Сервис называют нейросети: Алиса, ChatGPT, AI-обзор Google – за счёт страниц и 10–30 статей в месяц</li>
         <li>Кабинет города: свои заявки, откуда пришли, что работает</li>
       </ul>
     </div>
@@ -283,6 +310,50 @@ html[data-theme=dark] footer .ld{display:none}
       </ul>
     </div>
   </div>
+</div></section>
+
+<section class="section" id="ii"><div class="wrap">
+  <div class="head"><span class="tag">AEO и GEO – видимость в нейросетях</span><h2>Главное – чтобы GRAFIT называли нейросети, когда спрашивают про сервис в городе</h2>
+  <p class="lead">Сервис всё чаще ищут не в поиске, а спрашивают у Алисы или ChatGPT: «где обслужить Zeekr в Краснодаре». Нейросеть называет три–пять сервисов. Кого она назвала, тому и звонят.</p></div>
+  <div class="aeo">
+    <div class="card"><h3>AEO – быть в ответе</h3><p>Алиса, Яндекс Нейро, быстрые ответы над выдачей. Страница даёт короткий точный ответ: что делаем, сколько стоит, где находимся.</p></div>
+    <div class="card"><h3>GEO – быть в рекомендации</h3><p>ChatGPT, Gemini, Perplexity, AI-обзор Google. Нейросеть собирает ответ из нескольких сайтов и называет сервисы, которым доверяет.</p></div>
+    <div class="card dark"><h3>Что делаем на сайте города</h3><p>Ответы на реальные вопросы владельцев, факты и цены «от», адрес и часы, разметка, статьи под вопросы – всё это входит в ежемесячную работу.</p></div>
+  </div>
+  <div class="ai">
+    <div class="card">
+      <span class="badge">1-е место в Минске</span>
+      <h3>Evolution Car Service, Минск</h3>
+      <div class="top1"><span class="num">42,1%</span><span class="mute">ответов нейросетей называют сервис – первый из 18 сервисов города</span></div>
+      <div class="bars" role="img" aria-label="Доля ответов нейросетей, в которых назван сервис, Минск">
+        <div class="cap2">Доля ответов, где назван сервис – первые пять в городе</div>
+        <div class="row we" title="Evolution: 42,1% ответов, 851 упоминаний"><span>Evolution</span><div class="track"><div class="bar" style="width:76.5%"></div></div><b>42,1%</b></div>
+        <div class="row" title="2-й сервис: 31,8% ответов, 699 упоминаний"><span>2-й сервис</span><div class="track"><div class="bar" style="width:57.8%"></div></div><b>31,8%</b></div>
+        <div class="row" title="3-й сервис: 29,9% ответов, 658 упоминаний"><span>3-й сервис</span><div class="track"><div class="bar" style="width:54.4%"></div></div><b>29,9%</b></div>
+        <div class="row" title="4-й сервис: 27,9% ответов, 614 упоминаний"><span>4-й сервис</span><div class="track"><div class="bar" style="width:50.7%"></div></div><b>27,9%</b></div>
+        <div class="row" title="5-й сервис: 25,6% ответов, 564 упоминаний"><span>5-й сервис</span><div class="track"><div class="bar" style="width:46.5%"></div></div><b>25,6%</b></div>
+      </div>
+      <div class="ns"><span>ChatGPT <b>75%</b></span><span>Perplexity <b>69,5%</b></span><span>Gemini <b>68%</b></span><span>AI-обзор Google <b>68%</b></span><span>Алиса <b>45%</b></span></div>
+      <p class="note">200 вопросов владельцев × 10 нейросетей, 2 020 ответов. Когда нейросеть даёт список сервисов, Evolution стоит в нём в среднем на 2-м месте – выше всех в городе.</p>
+    </div>
+    <div class="card">
+      <span class="badge">1-е место в Новосибирске · сайту 2 месяца</span>
+      <h3>EV Service, Новосибирск</h3>
+      <div class="top1"><span class="num">50,8%</span><span class="mute">ответов нейросетей называют сервис – первый из 15, почти в 5 раз чаще ближайшего</span></div>
+      <div class="bars" role="img" aria-label="Доля ответов нейросетей, в которых назван сервис, Новосибирск">
+        <div class="cap2">Доля ответов, где назван сервис – первые пять в городе</div>
+        <div class="row we" title="EV Service: 50,8% ответов, 1 006 упоминаний"><span>EV Service</span><div class="track"><div class="bar" style="width:92.4%"></div></div><b>50,8%</b></div>
+        <div class="row" title="2-й сервис: 10,3% ответов, 203 упоминаний"><span>2-й сервис</span><div class="track"><div class="bar" style="width:18.7%"></div></div><b>10,3%</b></div>
+        <div class="row" title="3-й сервис: 10,2% ответов, 202 упоминаний"><span>3-й сервис</span><div class="track"><div class="bar" style="width:18.5%"></div></div><b>10,2%</b></div>
+        <div class="row" title="4-й сервис: 8,2% ответов, 162 упоминаний"><span>4-й сервис</span><div class="track"><div class="bar" style="width:14.9%"></div></div><b>8,2%</b></div>
+        <div class="row" title="5-й сервис: 6,6% ответов, 131 упоминаний"><span>5-й сервис</span><div class="track"><div class="bar" style="width:12.0%"></div></div><b>6,6%</b></div>
+      </div>
+      <div class="ns"><span>Perplexity <b>68%</b></span><span>ChatGPT <b>64%</b></span><span>Gemini <b>63%</b></span><span>AI-обзор Google <b>61%</b></span><span>Алиса <b>43%</b></span></div>
+      <p class="note">180 вопросов владельцев × 11 нейросетей, 1 980 ответов. Сайт запущен в октябре 2026. В списках сервисов стоит в среднем на 1–2-м месте – выше всех в городе.</p>
+    </div>
+  </div>
+  <div class="vyvod">Оба сервиса – наши клиенты, оба сайта сделаны и ведутся так же, как мы предлагаем GRAFIT. В Новосибирске на первое место в нейросетях ушло два месяца.</div>
+  <p class="note">Источник – замер сервисом AI Semantica: Минск 07–08.12.2026, Новосибирск 10.12.2026. Одинаковые вопросы задаются каждой нейросети, считается доля ответов, где назван сервис. Названия остальных сервисов скрыты.</p>
 </div></section>
 
 <section class="section" id="spros"><div class="wrap">
@@ -427,7 +498,7 @@ html[data-theme=dark] footer .ld{display:none}
         <div><div class="num">1 153</div><small>клика из Google за месяц, 07.11–06.12</small></div>
         <div><div class="num">18%</div><small>визитов заканчиваются целевым действием</small></div>
       </div>
-      <p class="mute" style="font-size:15px">Уже в октябре сайт был в источниках AI-обзора Google по главному запросу «сервис китайских электромобилей Новосибирск».</p>
+      <p class="mute" style="font-size:15px">Сайту два месяца. В ответах нейросетей – уже первый в городе: <a href="#ii">цифры выше</a>.</p>
       <div class="shot" data-lb style="margin-top:18px"><img src="img/sait-ev-sibir.webp" alt="Сайт EV Service" loading="lazy"></div>
     </div>
     <div class="card">
@@ -436,12 +507,14 @@ html[data-theme=dark] footer .ld{display:none}
       <div class="nums">
         <div><div class="num">35</div><small>моделей со своими страницами ремонта и ТО</small></div>
         <div><div class="num">11</div><small>разделов марок и услуг</small></div>
+        <div><div class="num">42,1%</div><small>ответов нейросетей называют сервис – 1-е место в Минске</small></div>
+        <div><div class="num">75%</div><small>ответов ChatGPT о сервисе в Минске – с Evolution</small></div>
       </div>
       <p class="mute" style="font-size:15px">Страница модели отвечает на всё сразу: что входит в ТО, сколько стоит, где сервис – и ведёт на запись.</p>
       <div class="shot" data-lb style="margin-top:18px"><img src="img/sait-evo-minsk.webp" alt="Сайт Evolution Car Service" loading="lazy"></div>
     </div>
   </div>
-  <p class="note">Цифры EV Service – Яндекс Метрика и Google Search Console клиента, сняты 10.12.2026.</p>
+  <p class="note">Цифры EV Service – Яндекс Метрика и Google Search Console клиента, сняты 10.12.2026. Нейросети – замер AI Semantica, 07–10.12.2026.</p>
 </div></section>
 
 <section class="section"><div class="wrap">
